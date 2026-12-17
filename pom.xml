@@ -18,7 +18,7 @@
 
         <!-- Project dependency versions -->
         <httpcomponents.version>5.7</httpcomponents.version>
-        <jackson.version>3.3.0</jackson.version>
+        <jackson.version>3.3.1</jackson.version>
         <nimbus.jose.jwt.version>10.11.1</nimbus.jose.jwt.version>
 
         <!-- Project test dependency versions -->
