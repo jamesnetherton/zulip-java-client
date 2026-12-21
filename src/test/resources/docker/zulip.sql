@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 0bs4tpyoI0FH3rY7Vlt3bGj88L2KfmxjBXhgd2i6beAfau5EFwxardcBLiCbgYL
+\restrict wDd0rrrdjMpQzVI15vcUVvZX4eEuH6s849hGBssBHH6KIVYNU5ypO0rHMS5mMIj
 
 -- Dumped from database version 14.19
 -- Dumped by pg_dump version 14.19
@@ -4894,6 +4894,8 @@ COPY zulip.django_migrations (id, app, name, applied) FROM stdin;
 888	zerver	0812_delete_inaccessible_user_topics	2026-11-13 08:22:14.507194+00
 889	zerver	0813_alter_preregistrationuser_external_auth_id_and_more	2026-11-13 08:22:14.553235+00
 890	zerver	0815_merge	2026-11-13 08:22:14.554026+00
+891	zerver	0820_reset_attachment_public_caches	2026-12-21 14:29:41.76353+00
+892	zerver	0821_merge	2026-12-21 14:29:41.764439+00
 \.
 
 
@@ -5930,7 +5932,7 @@ SELECT pg_catalog.setval('zulip.django_content_type_id_seq', 85, true);
 -- Name: django_migrations_id_seq; Type: SEQUENCE SET; Schema: zulip; Owner: zulip
 --
 
-SELECT pg_catalog.setval('zulip.django_migrations_id_seq', 890, true);
+SELECT pg_catalog.setval('zulip.django_migrations_id_seq', 892, true);
 
 
 --
@@ -12149,5 +12151,5 @@ ALTER TABLE ONLY zulip.zerver_usertopic
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 0bs4tpyoI0FH3rY7Vlt3bGj88L2KfmxjBXhgd2i6beAfau5EFwxardcBLiCbgYL
+\unrestrict wDd0rrrdjMpQzVI15vcUVvZX4eEuH6s849hGBssBHH6KIVYNU5ypO0rHMS5mMIj
 
